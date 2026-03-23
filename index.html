@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black">
+    <nav class="p-4 flex justify-start items-center gap-16">
+        <div class="flex justify-start items-center gap-16 px-4">
+        <h1 class="font-bold md:text-5xl text-xl mt-4 px-8 ml-24 tracking-wider italic icon bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text">AQ</h1>
+        <div>
+            <ul class="flex space-x-10 mt-2 px-40 gap-20 text-lg text-center justify-center items-center">
+            <li><a href="#Home" class="text-cyan-200 hover:text-cyan-400 text-[18px] font-bold">Home</a></li>
+            <li><a href="#AboutMe" class="text-white hover:text-cyan-400 text-[18px] font-bold">About Me</a></li>
+            <li><a href="#Projects" class="text-white hover:text-cyan-400 text-[18px] font-bold">Projects</a></li>
+            <li><a href="#Contact" class="text-white hover:text-cyan-400 text-[18px] font-bold">Contact</a></li>
+            <a href="CV.pdf" target="_blank" rel="noopener noreferrer">
+            <button class="bg-white text-black px-6 py-2 rounded-md text-xl font-bold" style="transform: none;">Download CV</button></a>
+        </div>
+        </div>
+    </nav>
+    <div class=" mx-auto mt-30 flex flex-col justify-center items-center text-center border-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text">
+        <div class="w-32 h-32 md:h-40 md:w-40">
+            <img src="avatar.jpg" alt="" class="rounded-full h-full w-full  border-4 border-cyan-400">
+        </div>
+        <!-- <img src="avatar.jpg" alt="" class="rounded-full h-full w-full object-cover border-4 border-cyan-400"> -->
+        <h1 class="text-white font-bold text-3xl md:text-5xl text-center px-64 whitespace-nowrap my-3 bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text">JAMIU ABDULQOYUM</h1>
+        <span class="font-bold text-3xl whitespace-nowrap bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text">Fullstack Web Developer</span>
+        <p class="text-white text-center mt-4 font-semibold w-[90ch]">Are you looking for a <b class="bg-gradient-to-r from-[#4fc3f7] to-cyan-200 text-transparent bg-clip-text font-bold">fullstack web developer</b> that combines functionality and modern design with hands-on experience in HTML, CSS, JavaScript, and Tailwind CSS to bring your ideas to life? Worry not!. I've got you covered.</p>
+        <div class="flex gap-6 mt-6">
+        <a href="https://github.com/Ifetayo02" target="_blank" rel="noopener noreferrer">
+            <button class="bg-black text-white border-4 border-blue-800 rounded-full px-6 py-2 font-semibold">Github</button>
+        </a>
+        <a href="CV.pdf" target="_blank" rel="noopener noreferrer">
+        <button class="bg-white text-black  rounded-full px-6 py-2 font-semibold">Download CV</button>
+        </a>
+        </div>
+</div>
+<div class="text-white font-bold text-xl md:text-4xl text-center px-64 whitespace-nowrap my-20">
+    Tech Stack
+    <div class="flex justify-center items-center gap-10 mt-10 flex-col md:flex-row  transition-all duration-300 ease-in-out hover:scale-105 animate-bounce">  
+      <img src="html.webp" alt="">
+    <img src="css.webp" alt="">
+    <img src="javascript.webp" alt="">
+    <img src="reactjs.webp" alt="">
+    <img src="nodejs.webp" alt=""></div>
+  <div class="flex justify-center items-center gap-14 mt-10 flex-col md:flex-row  transition-all duration-300 ease-in-out hover:scale-105 animate-bounce">
+    <img src="simple-icons--tailwindcss.png" alt="" class="w-16 h-16">
+    <img src="akar-icons--graphql-fill.png" alt="" class="w-16 h-16">
+    <img src="catppuccin--typescript.png" alt="" class="w-16 h-16">
+    <img src="teenyicons--mongodb-solid.png" alt="" class="w-16 h-16">
+  </div>
+</div>
+  <div class="text-white text-center px-64 my-20">
+    <span class="font-bold text-2xl md:text-4xl  bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text " id="AboutMe">About Me</span>
+    <p class="text-white font-semibold   text-[20px] text-center w-[60ch] mx-auto mt-6 transition-all duration-300 ease-in-out hover:scale-105">I am Jamiu Abdulqoyum, a growing fullstack web developer passionate about building clean, modern,and responsive web experiences. Currently sharpening my skills in JavaScript,Tailwind CSS with a focus on turning design concepts into fully functional projects. <br>
+    Outside coding,i also enjoy reading.</p>
+    <a href="CV.pdf" target="_blank" rel="noopener noreferrer">
+    <button class="bg-black text-white border-4 border-blue-800 rounded-full px-6 py-2 font-semibold mt-4">Download CV</button>
+  </a>
+  </div>
+  <div class="text-white font-bold text-2xl md:text-3xl text-center px-64 whitespace-nowrap my-20" id="Projects">
+    <span class=" bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text md:text-4xl">Projects</span><br>
+    <span>Explore my portfolio of projects</span></div>
+     <div class="grid grid-cols-2 max-w-5xl mx-auto gap-8">
+      <div class="bg-[url('clipboard.png')] bg-cover bg-center p-16 p-4 rounded-lg  text-center">
+        <div class="bg-black/80 bg-opacity-70 p-6 rounded-lg bottom-8 left-8 right-8 backdrop-blur-sm  text-center transition-all duration-300 ease-in-out hover:scale-105">
+        <h2 class="text-xl font-bold mb-2 text-white text-center">Clipboard Landing Page</h2>
+        <p class="text-white mb-4 text-gray-300 text-center">A clipboard landing page that allows users to know more about their clipboard.</p>
+        <a href="https://aq-clipboard.vercel.app" class="text-cyan-400">View Project</a>
+      </div>
+     </div>
+     <div class="bg-[url('Unismart.png')] bg-cover bg-center p-16 p-4 rounded-lg  text-center">
+        <div class="bg-black/80 bg-opacity-70 p-6 rounded-lg bottom-8 left-8 right-8 backdrop-blur-sm grow-up:hover:bg-black/70 text-center transition-all duration-300 ease-in-out hover:scale-105 ">
+        <h2 class="text-xl font-bold mb-2 text-white text-center">Unismart Website</h2>
+        <p class="text-white mb-4 text-gray-300 text-center">A modern website that offers smart solutions to university students.</p>
+        <a href="https://unismart-project.vercel.app" class="text-cyan-400">View Project</a>
+      </div>
+     </div>
+  <div class="bg-[url('social.png')] bg-cover bg-center p-16 p-4 rounded-lg  text-center">
+        <div class="bg-black/80 bg-opacity-70 p-6 rounded-lg bottom-8 left-8 right-8 backdrop-blur-sm  text-center  transition-all duration-300 ease-in-out hover:scale-105">
+        <h2 class="text-xl font-bold mb-2 text-white text-center">Social Links Page</h2>
+        <p class="text-white mb-4 text-gray-300 text-center">A personal social links page that allows individuals to connect with me more easily.</p>
+        <a href="https://jamiu-abdulqoyum-socials.vercel.app" class="text-cyan-400">View Project</a>
+      </div>
+     </div> 
+       <div class="bg-[url('Weight.png')] bg-cover bg-center p-16 p-4 rounded-lg  text-center">
+        <div class="bg-black/80 bg-opacity-70 p-6 rounded-lg bottom-8 left-8 right-8 backdrop-blur-sm  text-center  transition-all duration-300 ease-in-out hover:scale-105">
+        <h2 class="text-xl font-bold mb-2 text-white text-center">Weight Converter Page</h2>
+        <p class="text-white mb-4 text-gray-300 text-center">A weight converter page that allows users to easily convert between different weight units.</p>
+        <a href="https://aq-weight-converter.vercel.app" class="text-cyan-400">View Project</a>
+      </div>
+     </div>  
+     </div>
+  <div>
+  <div class="text-white text-center px-64 mt-20">
+    <span class="font-bold text-2xl md:text-4xl text-white" id="Contact">Contact Me</span><br><br>
+    <span class="bg-gradient-to-r from-[#4fc3f7] to-[#f5f5f5] text-transparent bg-clip-text font-bold mt-8 text-xl">Let's get in Touch</span>
+    <div class="flex flex-col justify-center items-center gap-2 mt-2">
+    <form action="" class="space-y-4 mt-4">
+    <input type="text" placeholder="Your Name" required class="w-[30ch] md:w-[80ch] h-10 rounded-md px-4 bg-black border-2 border-white text-white focus:outline-none focus:border-cyan-400 ">
+    <input type="text" placeholder="Your Email" required class="w-[30ch] md:w-[80ch] h-10 rounded-md px-4 bg-black border-2 border-white text-white focus:outline-none focus:border-cyan-400">
+    <textarea name="" id="" cols="30" rows="5" placeholder="Your Message" required class="w-[30ch] md:w-[80ch] h-32 rounded-md px-4 py-2 bg-black border-2 border-white text-white focus:outline-none focus:border-cyan-400"></textarea><br>
+    <button class="bg-white text-black rounded-md px-24 py-2 font-semibold mt-4">Send Message</button>
+  </form>
+  <div class="flex justify-center items-center gap-6 mt-16  px-64 my-20 flex-col md:flex-row bg-black py-0 ">
+    <a href="https://github.com/Ifetayo02" target="_blank" rel="noopener noreferrer">
+      <img src="ri--github-fill.png" alt="" class="w-16 h-16">
+    </a>
+    <a href="https://twitter.com/Ifetayo02" target="_blank" rel="noopener noreferrer">
+      <img src="line-md--twitter-x.png" alt=""  class="w-16 h-16">
+    </a>
+    <a href="https://linkedin.com/in/Ifetayo02" target="_blank" rel="noopener noreferrer">
+      <img src="mdi--linkedin.png" alt="" class="w-16 h-16">
+    </a>
+  </div>
+    <span class="top-2">&copy; 2025 Jamiu Abdulqoyum. All rights reserved.</span>
+</div>
+  </div>
+
+</body>
+</html>
